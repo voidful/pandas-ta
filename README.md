@@ -22,6 +22,8 @@ _Pandas Technical Analysis_ (**Pandas TA**) is an easy to use library that lever
 
 <br/>
 
+Choose one indicator from the [examples](examples) and use a short series with a known index. Compare the first non-missing value, column name and row timestamps with the [tests](tests) before joining the result back to the original table. [Implementation](pandas_ta) · [Documentation](docs) · [Dependencies](requirements.txt)
+
 # **Table of contents**
 
 <!--ts-->
